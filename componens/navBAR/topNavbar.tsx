@@ -26,7 +26,7 @@ const NavBar = ({ page, handleLogout }: NavBarProps) => {
   ];
 
   return (
-    <div className="flex items-center justify-between w-full px-4 py-2 bg-blue-600 text-white">
+    <div className="flex items-center justify-between w-full px-4 py-2 bg-black text-white">
       <p className="text-xl font-semibold">{page}</p>
 
       <div className="flex items-center gap-4">

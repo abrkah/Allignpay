@@ -1,15 +1,11 @@
-"use client";
-import React from "react";
-
-// Mocked user data – replace with actual auth/user context
-const storedRole = localStorage.getItem("Role");
-
-const DashboardPage = () => {
+// app/page.tsx
+export default function HomePage() {
   return (
-    <div>
-      <h1>dashboard</h1>
-    </div>
+    <main className="flex min-h-screen flex-col items-center justify-center bg-gray-50 p-4">
+      <h1 className="text-4xl font-bold text-blue-700">Welcome to AlignPay</h1>
+      <p className="mt-4 text-lg text-gray-600">
+        Your all-in-one SaaS solution for Payroll & OKR Management.
+      </p>
+    </main>
   );
-};
-
-export default DashboardPage;
+}

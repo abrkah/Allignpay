@@ -1,4 +1,13 @@
-"use client";
-export default function OKRPlanningPage() {
-  return <div className="text-xl font-semibold">OKR_planning</div>;
+import React from "react";
+import DashboardLayout from "@/componens/layout/dashboardLayout"; 
+
+export default function OkrPlanningPage() {
+  return (
+    <DashboardLayout>
+      <h1 className="text-2xl font-bold text-gray-800">OKR Planning</h1>
+      <p className="mt-2 text-gray-600">
+        Set your team’s objectives and key results.
+      </p>
+    </DashboardLayout>
+  );
 }
